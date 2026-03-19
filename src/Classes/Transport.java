@@ -1,4 +1,4 @@
-package Enums;
+package Classes;
 
 public enum Transport {
     FEW,
