@@ -17,10 +17,10 @@ public class Flat implements Comparable<Flat> {
     private House house; //Поле может быть null
 
     public Flat(Long id, String name, Coordinates coordinates, LocalDateTime creationDate, Float area, Long numberOfRooms, Boolean furniture, Furnish furnish, Transport transport, House house) {
-        this.id = ManagerSetId.generateId();
+        this.id = id;
         this.name = name;
         this.coordinates = coordinates;
-        this.creationDate = LocalDateTime.now();
+        this.creationDate = creationDate;
         this.area = area;
         this.numberOfRooms = numberOfRooms;
         this.furniture = furniture;

@@ -2,6 +2,7 @@ package Managers;
 
 import Classes.*;
 
+import java.time.LocalDateTime;
 import java.util.Scanner;
 
 public class Validation {
@@ -18,6 +19,7 @@ public class Validation {
         Transport transport = getTransport();
         return new Flat(name, coordinates, area, numberOfRooms, furniture, house, furnish, transport);
     }
+
 
     public static String getName() {
         while (true) {

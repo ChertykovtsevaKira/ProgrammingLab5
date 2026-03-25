@@ -14,19 +14,12 @@ public class UpdateId implements Command {
     @Override
     public void execute(String... args) {
         try {
-            if(args.length !=1){
+            if (args.length != 1) {
                 System.out.println("Неверное количество аргументов");
+                return;
             }
             Long newId = Long.parseLong(args[0]);
-            for (Flat el : collectionManager.getCollectionFlat()) {
-                if (el.getId().equals(newId)) {
-                    Flat newflat = Validation.checkValidation();
-
-                    System.out.println("Элемент обновлен");
-                } else {
-                    System.out.println("В коллекции нет элемента с таким Id");
-                }
-            }
+            collectionManager.UpdateCollection(newId);
         } catch (NumberFormatException e) {
             System.out.println("Неправильный формат данных, введите число:");
         }
