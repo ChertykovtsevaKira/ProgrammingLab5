@@ -1,10 +1,10 @@
 package Classes;
 
 import java.time.LocalDateTime;
-import java.time.ZonedDateTime;
+
 import Managers.ManagerSetId;
 
-public class Flat {
+public class Flat implements Comparable<Flat> {
     private Long id; //Поле не может быть null, Значение поля должно быть больше 0, Значение этого поля должно быть уникальным, Значение этого поля должно генерироваться автоматически
     private String name; //Поле не может быть null, Строка не может быть пустой
     private Coordinates coordinates; //Поле не может быть null
@@ -17,7 +17,7 @@ public class Flat {
     private House house; //Поле может быть null
 
     public Flat(Long id, String name, Coordinates coordinates, LocalDateTime creationDate, Float area, Long numberOfRooms, Boolean furniture, Furnish furnish, Transport transport, House house) {
-        this.id  = ManagerSetId.generateId();
+        this.id = ManagerSetId.generateId();
         this.name = name;
         this.coordinates = coordinates;
         this.creationDate = LocalDateTime.now();
@@ -28,5 +28,61 @@ public class Flat {
         this.transport = transport;
         this.house = house;
     }
+
+    public Flat(String name, Coordinates coordinates, Float area, Long numberOfRooms, Boolean furniture, House house, Furnish furnish, Transport transport) {
+        this.id = ManagerSetId.generateId();
+        this.name = name;
+        this.coordinates = coordinates;
+        this.creationDate = LocalDateTime.now();
+        this.area = area;
+        this.numberOfRooms = numberOfRooms;
+        this.furniture = furniture;
+        this.furnish = furnish;
+        this.transport = transport;
+        this.house = house;
+    }
+
+    public Long getId() {
+        return this.id;
+    }
+
+    @Override
+    public int compareTo(Flat o) {
+        return this.id.compareTo(o.id);
+    }
+
+    public String getName() {
+        return this.name;
+    }
+
+    public Coordinates getCoordinates() {
+        return this.coordinates;
+    }
+
+    public LocalDateTime getCreationDate() {
+        return this.creationDate;
+    }
+
+    public Float getArea() {
+        return this.area;
+    }
+
+    public Long getNumberOfRooms() {
+        return this.numberOfRooms;
+    }
+
+    public void setId(Long newId) {
+        this.id = newId;
+    }
+
+    public Boolean getFurniture() {
+        return this.furniture;
+    }
+
+    public Furnish getFurnish(){return this.furnish;}
+
+    public Transport getTransport(){return this.transport;}
+
+    public House getHouse(){return this.house;}
 
 }

@@ -5,76 +5,196 @@ import Classes.*;
 import java.util.Scanner;
 
 public class Validation {
-    Scanner scanner = new Scanner(System.in);
+    static Scanner scanner = new Scanner(System.in);
 
-    public Flat checkValidation() {
-        return null;
+    public static Flat checkValidation() {
+        String name = getName();
+        Coordinates coordinates = new Coordinates(getCoordinateX(), getCoordinateY());
+        Float area = getArea();
+        Long numberOfRooms = getNumberOfRooms();
+        Boolean furniture = getFurniture();
+        House house = getHouse();
+        Furnish furnish = getFurnish();
+        Transport transport = getTransport();
+        return new Flat(name, coordinates, area, numberOfRooms, furniture, house, furnish, transport);
     }
 
-    public String getName() {
+    public static String getName() {
         while (true) {
             System.out.println("Введите name: ");
-            String name = scanner.nextLine();
-            if (name instanceof String && name != null) {
+            String name = scanner.nextLine().trim();
+            if (!name.trim().isEmpty()) {
                 System.out.println("Результат сохранен");
                 return name;
             } else {
                 System.out.println("Введен неправильный формат данных, поле не может быть пустым, попробуйте еще раз:");
             }
         }
-
     }
 
-    public Float getCoordinateX() {
+    public static Float getCoordinateX() {
         while (true) {
             try {
                 System.out.println("Введите X:");
-                Float X = Float.parseFloat(scanner.nextLine());
-                System.out.println("Результат сохранен");
-                return X;
-            } catch (NullPointerException e) {
-                System.out.println();
+                Float X = Float.parseFloat(scanner.nextLine().trim());
+                if (X <= 243) {
+                    System.out.println("Результат сохранен");
+                    return X;
+                } else {
+                    System.out.println("Число не может превышать 243");
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Некорректный ввод данных, введите число");
             }
         }
     }
 
-    public Float getCoordinateY() {
+    public static Float getCoordinateY() {
         while (true) {
             try {
-                System.out.println("Введите X:");
-                Float Y = Float.parseFloat(scanner.nextLine());
-                System.out.println("Результат сохранен");
-                return Y;
-            } catch (NullPointerException e) {
-                System.out.println();
+                System.out.println("Введите Y:");
+                Float Y = Float.parseFloat(scanner.nextLine().trim());
+                if (Y >= -634) {
+                    System.out.println("Результат сохранен");
+                    return Y;
+                } else {
+                    System.out.println("Число не может быть меньше -634");
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Некорректный ввод данных, введите число");
             }
         }
     }
-    public Float getArea(){
-        while (true){
-            System.out.println("Введите area:");
-            Float area = Float.parseFloat(scanner.nextLine());
-            if(area <= 845 && area >0) {
-                System.out.println("Результат сохранен");
-                return area;
-            }else{
-                System.out.println("Некорректный ввод данных, значение должно быть больше нуля и не более 845");
-            }
-        }
-    }
-    public Long getNumberOfRooms(){
-        while (true){
-            System.out.println("Введите numberOfrooms:");
-            Long numberOfrooms = Long.parseLong(scanner.nextLine());
-            if (numberOfrooms > 0){
-                System.out.println("Результат сохранен");
-                return numberOfrooms;
-            }else{System.out.println("Некорректный ввод данных, значение должно быть больше нуля");
-            }
 
+    public static Float getArea() {
+        while (true) {
+            try {
+                System.out.println("Введите area:");
+                Float area = Float.parseFloat(scanner.nextLine().trim());
+                if (area > 0 && area < 845) {
+                    System.out.println("Результат сохранен");
+                    return area;
+                } else {
+                    System.out.println("Число не может превышать 845 и должно быть больше нуля");
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Некорректный ввод данных, введите число");
             }
         }
-
     }
+
+    public static Long getNumberOfRooms() {
+        while (true) {
+            try {
+                System.out.println("Введите numberOfrooms:");
+                Long numberOfrooms = Long.parseLong(scanner.nextLine().trim());
+                if (numberOfrooms > 0) {
+                    System.out.println("Результат сохранен");
+                    return numberOfrooms;
+                } else {
+                    System.out.println("Некорректный ввод данных, значение должно быть больше нуля");
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Некорректный ввод данных, введите число");
+            }
+        }
+    }
+
+    public static Boolean getFurniture() {
+        while (true) {
+            System.out.println("Введите значение для Furniture(true/false):");
+            String furnish = scanner.nextLine().trim();
+            if (furnish.trim().equals("true")) {
+                System.out.println("Результат сохранен");
+                return true;
+            } else if (furnish.trim().equals("false")) {
+                System.out.println("Результат сохранен");
+                return false;
+            } else {
+                System.out.println("Ошибка при вводе furnish");
+            }
+        }
+    }
+
+    public static House getHouse() {
+        String name = getHousename();
+        Long year = getHouseYear();
+        Long numberOfLifts = getHouseYnumberOfLifts();
+        return new House(name, year, numberOfLifts);
+    }
+
+    public static String getHousename() {
+        while (true) {
+            System.out.println("Введите name для поля House: ");
+            String name = scanner.nextLine().trim();
+            System.out.println("Результат сохранен");
+            return name;
+        }
+    }
+
+    public static Long getHouseYear() {
+        while (true) {
+            try {
+                System.out.println("Введите year: ");
+                Long year = Long.parseLong(scanner.nextLine().trim());
+                if (!year.equals(0)) {
+                    System.out.println("Результат сохранен");
+                    return year;
+
+                } else {
+                    System.out.println("Некорректный ввод данных, значение должно быть больше нуля");
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Некорректный ввод данных, введите число");
+            }
+        }
+    }
+
+    public static Long getHouseYnumberOfLifts() {
+        while (true) {
+            try {
+                System.out.println("Введите numberOfLifts: ");
+                Long numberOfLifts = Long.parseLong(scanner.nextLine().trim());
+                if (!numberOfLifts.equals(0)) {
+                    System.out.println("Результат сохранен");
+                    return numberOfLifts;
+
+                } else {
+                    System.out.println("Некорректный ввод данных, значение должно быть больше нуля");
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Некорректный ввод данных, введите число");
+            }
+        }
+    }
+
+    public static Furnish getFurnish() {
+        while (true) {
+            System.out.println("Введите furnish из допустимых вариантов (DESIGNER, NONE, FINE, LITTLE)");
+            String newfurnish = scanner.nextLine().trim();
+            try {
+                Furnish furnish = Furnish.valueOf(newfurnish);
+                System.out.println("Результат сохранен");
+                return furnish;
+
+            } catch (IllegalArgumentException e) {
+                System.out.println("Некорректный ввод значения ");
+            }
+        }
+    }
+    public static Transport getTransport(){
+        while (true){
+            System.out.println("Введите transport из допустимых вариантов (FEW, NONE, LITTLE)");
+            String newTransport = scanner.nextLine().trim();
+            try{
+                Transport transport = Transport.valueOf(newTransport);
+                System.out.println("Результат сохранен");
+                return transport;
+            }catch (IllegalArgumentException e){
+                System.out.println("Некорректный ввод значения ");
+            }
+        }
+    }
+}
 
 

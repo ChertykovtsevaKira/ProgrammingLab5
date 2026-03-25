@@ -1,11 +1,13 @@
 package Managers;
 
 public class ManagerSetId {
-    private static long id = 0;
-    public static long generateId(){
+    private static long id = 1;
+
+    public static long generateId() {
         return id++;
     }
-    public static void setId(long maxId){
-        id = maxId++;
+
+    public static void setId(Long newId) {
+        id = newId;
     }
 }

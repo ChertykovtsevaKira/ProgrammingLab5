@@ -1,8 +1,11 @@
 package Classes;
 
-public enum Furnish {
+public enum Furnish  {
     DESIGNER,
     NONE,
     FINE,
     LITTLE;
+
+    Furnish() {
+    }
 }
