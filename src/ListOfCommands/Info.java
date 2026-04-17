@@ -1,7 +1,4 @@
 package ListOfCommands;
-
-import Managers.CollectionManager;
-
 import static Managers.CommandInvoker.collectionManager;
 
 public class Info implements Command {

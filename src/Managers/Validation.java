@@ -17,7 +17,7 @@ public class Validation {
         House house = getHouse();
         Furnish furnish = getFurnish();
         Transport transport = getTransport();
-        return new Flat(name, coordinates, area, numberOfRooms, furniture, house, furnish, transport);
+        return new Flat(name, coordinates, area, numberOfRooms, furniture, furnish, transport, house);
     }
 
 
@@ -104,12 +104,12 @@ public class Validation {
 
     public static Boolean getFurniture() {
         while (true) {
-            System.out.println("Введите значение для Furniture(true/false):");
+            System.out.println("Введите значение для Furniture(true(1)/false(2)):");
             String furnish = scanner.nextLine().trim();
-            if (furnish.trim().equals("true")) {
+            if (furnish.trim().equals("true") || furnish.trim().equals("1")) {
                 System.out.println("Результат сохранен");
                 return true;
-            } else if (furnish.trim().equals("false")) {
+            } else if (furnish.trim().equals("false") || furnish.trim().equals("2")) {
                 System.out.println("Результат сохранен");
                 return false;
             } else {
@@ -172,27 +172,41 @@ public class Validation {
 
     public static Furnish getFurnish() {
         while (true) {
-            System.out.println("Введите furnish из допустимых вариантов (DESIGNER, NONE, FINE, LITTLE)");
+            System.out.println("Введите furnish из допустимых вариантов (DESIGNER(1), NONE(2), FINE(3), LITTLE(4))");
             String newfurnish = scanner.nextLine().trim();
             try {
-                Furnish furnish = Furnish.valueOf(newfurnish);
-                System.out.println("Результат сохранен");
-                return furnish;
-
+                Furnish furnish;
+                if (newfurnish.equals("1") || newfurnish.equals("2") || newfurnish.equals("3") || newfurnish.equals("4")) {
+                    furnish = Furnish.getFromNumber(newfurnish);
+                    System.out.println("Результат сохранен");
+                    return furnish;
+                } else {
+                    furnish = Furnish.valueOf(newfurnish);
+                    System.out.println("Результат сохранен");
+                    return furnish;
+                }
             } catch (IllegalArgumentException e) {
                 System.out.println("Некорректный ввод значения ");
             }
         }
     }
-    public static Transport getTransport(){
-        while (true){
-            System.out.println("Введите transport из допустимых вариантов (FEW, NONE, LITTLE)");
+
+    public static Transport getTransport() {
+        while (true) {
+            System.out.println("Введите transport из допустимых вариантов (FEW(1), NONE(2), LITTLE(3))");
             String newTransport = scanner.nextLine().trim();
-            try{
-                Transport transport = Transport.valueOf(newTransport);
-                System.out.println("Результат сохранен");
-                return transport;
-            }catch (IllegalArgumentException e){
+            try {
+                Transport transport;
+                if (newTransport.equals("1") || newTransport.equals("2") || newTransport.equals("3")) {
+                    transport = Transport.getFromNumber(newTransport);
+                    System.out.println("Результат сохранен");
+                    return transport;
+                } else {
+                    transport = Transport.valueOf(newTransport);
+                    System.out.println("Результат сохранен");
+                    return transport;
+                }
+            } catch (IllegalArgumentException e) {
                 System.out.println("Некорректный ввод значения ");
             }
         }

@@ -19,7 +19,7 @@ public class AddIfMin implements Command {
         for (Flat el : collection) {
             if (flat.compareTo(el) < 0) {
                 collectionManager.addCollections(flat);
-                System.out.println("Элемент добавлен в коллекцию, id = " + flat.getId());
+                System.out.println("Элемент добавлен в коллекцию, id: " + flat.getId());
             } else {
                 System.out.println("id текущего элемента больше id минимального элемента в коллекции");
             }

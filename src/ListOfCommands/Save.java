@@ -13,38 +13,32 @@ import java.io.PrintWriter;
 import static Managers.CommandInvoker.collectionManager;
 
 public class Save implements Command {
-    String information = "save : сохранить коллекцию в файл";
+    String information = "save : сохранить коллекцию в файл(из переменной окружения)";
 
     @Override
     public void execute(String... args) {
-        if (args.length != 1) {
-            System.out.println("Неверное количество аргументов");
+        String filename = System.getenv("VAR");
+        if (filename == null) {
+            System.out.println("Переменная окружения пуста");
             return;
         }
-        String path = args[0].trim();
-        File file = new File(path);
-        if(!path.endsWith(".json")){
-            System.out.println("Ошибка: файл должен быть с расширением .json");
-            return;
-        }
+        File file = new File(filename);
         try {
             ObjectMapper mapper = new ObjectMapper();
             mapper.registerModule(new JavaTimeModule());
             mapper.enable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS);
-            mapper.enable(SerializationFeature.INDENT_OUTPUT);
-            String json = mapper.writeValueAsString(collectionManager);
+            //mapper.enable(SerializationFeature.INDENT_OUTPUT);
+            String json = mapper.writeValueAsString(collectionManager.getCollectionFlat());
             PrintWriter writer = new PrintWriter(file);
             writer.print(json);
             writer.close();
-            System.out.println("Коллекция сохранена");
+            System.out.println("Коллекция сохранена в файл: " + filename);
 
         } catch (JsonProcessingException e) {
             System.out.println("Ошибка парсинга");
         } catch (FileNotFoundException e) {
             System.out.println("Файл не найден");
         }
-
-
     }
 
     @Override

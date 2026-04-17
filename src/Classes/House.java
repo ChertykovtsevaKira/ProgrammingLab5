@@ -1,5 +1,7 @@
 package Classes;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+
 public class House {
     private String name;
     private Long year; //Значение поля должно быть больше 0
@@ -10,15 +12,29 @@ public class House {
         this.year = year;
         this.numberOfLifts = numberOfLifts;
     }
-    public String getHouseName(){
+    public House(){}
+
+    public String getName(){
         return name;
     }
-    public  Long getHouseYear(){
+
+    public  Long getYear(){
         return year;
     }
+
     public  Long getNumberOfLifts(){
         return numberOfLifts;
     }
+
+    public void setName(String newname){
+        this.name = newname;
+    }
+     public void setYear(Long y){
+        this.year = y;
+     }
+     public void setNumberOfLifts(Long number){
+        this.numberOfLifts = number;
+     }
 }
 
 

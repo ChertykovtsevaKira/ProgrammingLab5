@@ -2,6 +2,8 @@ package ListOfCommands;
 
 import Classes.Flat;
 
+import java.util.ArrayList;
+
 import static Managers.CommandInvoker.collectionManager;
 
 public class FilterContainsName implements Command {
@@ -15,13 +17,15 @@ public class FilterContainsName implements Command {
             return;
         }
         String name = args[0].trim();
-
-        for (Flat el: collectionManager.getCollectionFlat()){
-            if(el.getName().contains(name)){
-                System.out.println("id: " + el.getId() + " name:  " + el.getName() + " X: " + el.getCoordinates().getX() + " Y: " + el.getCoordinates().getY() + " Creation Date: " + el.getCreationDate() + " Area: " + el.getArea() + " Number of rooms: " + el.getNumberOfRooms() + " Furniture: " + el.getFurniture() + " Furnish: " + el.getFurnish() + " Transport: " + el.getTransport() + " House: " + " name: "+ el.getHouse().getHouseName() + " year: " + el.getHouse().getHouseYear() + " numberOfLifts: " +  el.getHouse().getNumberOfLifts());
-                return;
-            }else {System.out.println(  "Нет элементов, значение поля name которых содержит заданную подстроку ");}
-        }
+        collectionManager.filterContainsName(name);
+//        ArrayList<Flat> collectionNames = new ArrayList<>();
+//
+//        for (Flat el: collectionManager.getCollectionFlat()){
+//            if(el.getName().contains(name)){
+//                collectionNames.add(el);
+//            }else {System.out.println(  "Нет элементов, значение поля name которых содержит заданную подстроку ");
+//            return;}
+//        }
     }
 
     @Override

@@ -19,9 +19,9 @@ public class RemoveById implements Command {
             }
             Long newid = Long.parseLong(args[0]);
             boolean flag = collectionManager.removeById(newid);
-            System.out.println("Элемент удален");
+            System.out.println("Элемент с id: " + newid + " удален");
             if (!flag) {
-                System.out.println("Элемента с таким id нет");
+                System.out.println("Элемента с id:" + newid +  "нет");
             }
         } catch (NumberFormatException e) {
             System.out.println("Ошибка ввода, введите число, которое является id");

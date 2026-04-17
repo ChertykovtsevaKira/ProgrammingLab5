@@ -18,7 +18,7 @@ public class RemoveLower implements Command {
                 for (Flat el : collectionManager.getSortedCollection()) {
                     if (el.getId() < id) {
                         collectionManager.removeById(el.getId());
-                        System.out.println("Элемент(ы) удален(ы)");
+                        System.out.println("Элемент c id: " + el.getId() + " удален");
                     }
                 }
             } catch (NumberFormatException e) {

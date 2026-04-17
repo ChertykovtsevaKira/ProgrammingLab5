@@ -5,7 +5,6 @@ public class Exit implements Command {
 
     @Override
     public void execute(String... args) {
-
         System.out.println("Завершение работы");
         System.exit(0);
     }

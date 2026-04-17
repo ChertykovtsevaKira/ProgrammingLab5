@@ -9,7 +9,7 @@ public class Clear implements Command {
     public void execute(String... args) {
         if (collectionManager.getSizeCollection() > 0) {
             collectionManager.clearCollection();
-            System.out.println("Коллекция очищена, размер" + collectionManager.getSizeCollection());
+            System.out.println("Коллекция очищена, размер " + collectionManager.getSizeCollection());
         } else {
             System.out.println("Коллекция пуста");
         }

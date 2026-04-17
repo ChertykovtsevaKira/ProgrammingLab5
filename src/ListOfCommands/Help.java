@@ -1,9 +1,10 @@
 package ListOfCommands;
 
-import java.util.ArrayList;
+
 import java.util.Map;
 
-import static runner.Runner.commandInvoker;
+import static Managers.CommandInvoker.commandInvoker;
+
 
 public class Help implements Command {
     String information = "help : вывести справку по доступным командам";

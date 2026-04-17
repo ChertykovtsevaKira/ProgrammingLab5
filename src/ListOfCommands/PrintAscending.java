@@ -1,8 +1,5 @@
 package ListOfCommands;
 
-import Classes.Flat;
-
-import java.util.ArrayList;
 
 import static Managers.CommandInvoker.collectionManager;
 
@@ -12,11 +9,7 @@ public class PrintAscending implements Command {
     @Override
     public void execute(String... args) {
         if (collectionManager.getSizeCollection() > 0) {
-            ArrayList<Flat> collection = new ArrayList<>();
-            collection.addAll(collectionManager.getSortedCollection());
-            for (Flat el : collection) {
-                System.out.println("id: " + el.getId() + " name:  " + el.getName() + " X: " + el.getCoordinates().getX() + " Y: " + el.getCoordinates().getY() + " Creation Date: " + el.getCreationDate() + " Area: " + el.getArea() + " Number of rooms: " + el.getNumberOfRooms());
-            }
+          collectionManager.showCollection();
 
         } else {
             System.out.println("Коллекция пуста");

@@ -1,5 +1,6 @@
 package Classes;
 
+import java.awt.geom.Arc2D;
 import java.time.LocalDateTime;
 
 import Managers.ManagerSetId;
@@ -29,7 +30,7 @@ public class Flat implements Comparable<Flat> {
         this.house = house;
     }
 
-    public Flat(String name, Coordinates coordinates, Float area, Long numberOfRooms, Boolean furniture, House house, Furnish furnish, Transport transport) {
+    public Flat(String name, Coordinates coordinates, Float area, Long numberOfRooms, Boolean furniture, Furnish furnish, Transport transport, House house) {
         this.id = ManagerSetId.generateId();
         this.name = name;
         this.coordinates = coordinates;
@@ -40,6 +41,9 @@ public class Flat implements Comparable<Flat> {
         this.furnish = furnish;
         this.transport = transport;
         this.house = house;
+    }
+
+    public Flat() {
     }
 
     public Long getId() {
@@ -79,10 +83,43 @@ public class Flat implements Comparable<Flat> {
         return this.furniture;
     }
 
-    public Furnish getFurnish(){return this.furnish;}
+    public Furnish getFurnish() {
+        return this.furnish;
+    }
 
-    public Transport getTransport(){return this.transport;}
+    public Transport getTransport() {
+        return this.transport;
+    }
 
-    public House getHouse(){return this.house;}
+    public House getHouse() {
+        return this.house;
+    }
 
+    public void setName(String newName) {
+        this.name = newName;
+    }
+    public  void setCoordinates(Coordinates newcoordinates){
+        this.coordinates = newcoordinates;
+    }
+    public void setCreationDate(LocalDateTime time){
+        this.creationDate = time;
+    }
+    public void setArea(Float newarea){
+        this.area = newarea;
+    }
+    public void setNumberOfRooms(Long num){
+        this.numberOfRooms = num;
+    }
+    public void setFurniture(Boolean furniture1){
+        this.furniture = furniture1;
+    }
+    public  void setFurnish(Furnish f){
+        this.furnish = f;
+    }
+    public void setTransport(Transport t){
+        this.transport = t;
+    }
+    public void setHouse(House h){
+        this.house = h;
+    }
 }
