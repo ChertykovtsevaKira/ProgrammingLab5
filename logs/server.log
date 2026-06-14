@@ -1,0 +1,16 @@
+2026-06-14 14:55:44.614 [main] INFO  server.managers.CollectionManager [requestId:] - CollectionManager инициализирован
+2026-06-14 14:55:44.626 [main] INFO  server.ServerMain [requestId:] - Запуск сервера
+2026-06-14 14:55:44.643 [main] INFO  server.ServerMain [requestId:] - Загрузка коллекции из файла: C:\Programming\Lab5\src\main\java\server\scripts\file.json
+2026-06-14 14:55:44.646 [main] INFO  server.managers.CollectionManager [requestId:] - Загрузка коллекции из файла: C:\Programming\Lab5\src\main\java\server\scripts\file.json
+2026-06-14 14:55:45.132 [main] INFO  server.managers.CollectionManager [requestId:] - В коллекции 9 элементов
+2026-06-14 14:55:45.132 [main] INFO  server.ServerMain [requestId:] - Сервер запущен на порту 11111
+2026-06-14 14:55:45.384 [main] INFO  server.ServerMain [requestId:] - Ожидание подключений...
+2026-06-14 14:55:53.611 [main] INFO  server.ServerMain [requestId:] - Подключился клиент: /127.0.0.1:51943
+2026-06-14 14:56:20.213 [main] INFO  server.ServerMain [requestId:] - Запрос: show
+2026-06-14 14:56:20.213 [main] INFO  server.managers.ServerLogger [requestId:] - Выполнение команды show
+2026-06-14 14:56:20.229 [main] INFO  server.managers.ServerLogger [requestId:] - Выведено 9 элементов
+2026-06-14 14:56:20.229 [main] INFO  server.ServerMain [requestId:] - Ответ: статус=200
+2026-06-14 14:56:57.317 [main] INFO  server.ServerMain [requestId:] - Запрос: filter_values
+2026-06-14 14:56:57.317 [main] INFO  server.ServerMain [requestId:] - Ответ: статус=400
+2026-06-14 14:57:26.836 [main] INFO  server.ServerMain [requestId:] - Запрос: filter_values
+2026-06-14 14:57:26.836 [main] INFO  server.ServerMain [requestId:] - Ответ: статус=400

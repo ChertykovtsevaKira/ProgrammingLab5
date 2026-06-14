@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="Lab5:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d1cb39dc-f2a2-4c90-b48e-6ebd45d688b8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/ClientMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Add.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/AddIfMin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Clear.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Command.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/ExecuteScript.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Exit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/FilterContainsName.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/FilterValues.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Help.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/PrintAscending.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/PrintDescending.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Read.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/RemoveById.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/RemoveHead.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/RemoveLower.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/Show.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/commands/UpdateId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/client/managers/CommandInvoker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/AdvancedProtocol.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/Protocol.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/CommandPacket.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/Message.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/Request.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/Response.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/classes/ExpressionParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/classes/FilterCriteria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/classes/FilterExpression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/packet/classes/Furnish.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/ServerMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Add.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/AddIfMin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Clear.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Exit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/FilterContainsName.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/FilterValues.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Help.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/PrintAscending.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/PrintDescending.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Read.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/RemoveById.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/RemoveHead.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/RemoveLower.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/Show.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/commands/UpdateId.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/managers/ServerLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/modules/ConnectionModule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/modules/ReadModule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/modules/WriteModule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/scripts/file1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/scripts/file2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/server/scripts/script1.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/log4j2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/logback.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/artifacts/Lab5_jar.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/fasterxml_jackson_core_databind.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/fasterxml_jackson_datatype_jsr310.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lab5.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Classes/Coordinates.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/packet/classes/Coordinates.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Classes/Flat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/packet/classes/Flat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Classes/Furnish.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Classes/House.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/packet/classes/House.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Classes/Transport.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/packet/classes/Transport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Add.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/AddIfMin.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Clear.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Command.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/server/commands/Command.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/ExecuteScript.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Exit.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/FilterContainsName.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Help.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Info.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/PrintAscending.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/PrintDescending.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Read.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/RemoveById.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/RemoveHead.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/RemoveLower.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Save.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/Show.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ListOfCommands/UpdateId.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Managers/CollectionManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/server/managers/CollectionManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Managers/CommandInvoker.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/server/managers/CommandInvoker.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Managers/ManagerSetId.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/packet/ManagerSetId.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Managers/Validation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/client/Validation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Scripts/file.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/server/scripts/file.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Scripts/file1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Scripts/script1.sh" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Scripts/script2.sh" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/server/scripts/script2.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Scripts/script3.sh" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/server/scripts/script3.sh" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Lab5" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Lab5" type="f1a62948:ProjectNode" />
+                <item name="Run Configurations" type="7b0102dc:RunConfigurationsNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="39WmzPRz1xtzuIQHNKOzI9Q4Qv0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ClientMain.executor": "Coverage",
+    "Application.Main.executor": "Run",
+    "Application.ServerMain.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "false",
+    "Gradle.Build Lab5.executor": "Run",
+    "Gradle.Lab5 [:Main.main()].executor": "Run",
+    "Gradle.Lab5 [:client.ClientMain.main()].executor": "Run",
+    "Gradle.Lab5 [:server.ServerMain.main()].executor": "Run",
+    "Gradle.Lab5 [checkstyleMain].executor": "Run",
+    "Gradle.Lab5 [javadoc].executor": "Run",
+    "Gradle.Lab5 [run].executor": "Run",
+    "Gradle.Lab5.executor": "Run",
+    "JAR Application.Lab5.jar.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Programming/Lab5",
+    "onboarding.tips.debug.path": "C:/Users/User/OneDrive/Документы/Прога/Lab5/src/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.15584415",
+    "settings.editor.selected.configurable": "preferences.editor"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "TEXT",
+      "yaml"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\OneDrive\Документы\Прога\Lab5\src\Classes" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Programming\Lab5\src\main\java\server\scripts" />
+      <recent name="C:\Programming\Lab5\src\main\java\server" />
+      <recent name="C:\Programming\Lab5\src\main\java" />
+      <recent name="C:\Programming\Lab5\src" />
+      <recent name="C:\Users\User\OneDrive\Документы\Прога\Lab5\src\Scripts" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="client.commands" />
+      <recent name="client.managers" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.ServerMain">
+    <configuration name="ClientMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="client.ClientMain" />
+      <module name="Lab5.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="client.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <envs>
+        <env name="VAR" value="C:\Programming\Lab5\src\main\java\scripts\file.json" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Lab5.main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <envs>
+        <env name="VAR" value="C:\Programming\Lab5\src\main\java\scripts\file.json" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Lab5" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <envs>
+        <env name="VAR" value="C:\Programming\Lab5\src\main\java\Scripts\file.json" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Lab5.main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServerMain" type="Application" factoryName="Application" nameIsGenerated="true">
+      <envs>
+        <env name="VAR" value="C:\Programming\Lab5\src\main\java\server\scripts\file.json" />
+      </envs>
+      <option name="MAIN_CLASS_NAME" value="server.ServerMain" />
+      <module name="Lab5.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="server.commands.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Lab5 [:client.ClientMain.main()]" type="GradleRunConfiguration" factoryName="Gradle">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="--stacktrace" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":client.ClientMain.main()" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab5 [checkstyleMain]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="checkstyleMain" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab5 [javadoc]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="javadoc" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab5 [run]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="env">
+          <map>
+            <entry key="VAR" value="C:\Programming\Lab5\src\main\java\scripts\file.json" />
+          </map>
+        </option>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="run" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab5" type="GradleRunConfiguration" factoryName="Gradle" nameIsGenerated="true">
+      <ExternalSystemSettings>
+        <option name="env">
+          <map>
+            <entry key="VAR" value="&quot;C:\Users\User\OneDrive\Документы\Прога\Lab5\src\Scripts\file.json&quot;" />
+          </map>
+        </option>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list />
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.Main" />
+      <item itemvalue="Application.ServerMain" />
+      <item itemvalue="Application.ClientMain" />
+      <item itemvalue="Gradle.Lab5 [:client.ClientMain.main()]" />
+      <item itemvalue="Gradle.Lab5" />
+      <item itemvalue="Gradle.Lab5 [javadoc]" />
+      <item itemvalue="Gradle.Lab5 [run]" />
+      <item itemvalue="Gradle.Lab5 [checkstyleMain]" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ClientMain" />
+        <item itemvalue="Gradle.Lab5 [javadoc]" />
+        <item itemvalue="Gradle.Lab5 [run]" />
+        <item itemvalue="Gradle.Lab5 [checkstyleMain]" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d1cb39dc-f2a2-4c90-b48e-6ebd45d688b8" name="Changes" comment="" />
+      <created>1770820466069</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770820466069</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="6af180ed-01c6-4091-82d0-8a317674da6b" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="6af180ed-01c6-4091-82d0-8a317674da6b">
+          <value>
+            <State />
+          </value>
+        </entry>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.io.IOException" package="java.io" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.io.FileNotFoundException" package="java.io" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.util.ConcurrentModificationException" package="java.util" />
+          <option name="timeStamp" value="16" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.NullPointerException" package="java.lang" />
+          <option name="timeStamp" value="17" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.ClassNotFoundException" package="java.lang" />
+          <option name="timeStamp" value="19" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.nio.BufferUnderflowException" package="java.nio" />
+          <option name="timeStamp" value="23" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Lab5$ClientMain.ic" NAME="ClientMain Coverage Results" MODIFIED="1781175439059" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>client.*</FILTER>
+    </SUITE>
+  </component>
+</project>
